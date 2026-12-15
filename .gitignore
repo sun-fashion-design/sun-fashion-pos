@@ -1,0 +1,6 @@
+*.csv
+*.xlsx
+*.json.bak
+.env*
+*.pem
+*.key
